@@ -62,3 +62,4 @@ Set input gain first on every track and leave the width at default until the bal
 DMG Audio Track Control is a product of DMG Audio. Windows is a trademark of Microsoft Corporation. Feature behaviour and interface details may differ between plugin versions, so check the vendor documentation for the build you are running.
 
 <!-- m:bcf859c7e7 -->
+
